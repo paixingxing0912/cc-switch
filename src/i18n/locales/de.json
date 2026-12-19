@@ -2946,7 +2946,7 @@
     "firstTokenHelpTitle": "Zeit bis zum ersten Token",
     "firstTokenHelp": "Wartezeit vom Senden der Anfrage bis zur ersten Modellausgabe.",
     "firstTokenHelpRouted": "Direkt vom Routing-Dienst gemessen",
-    "firstTokenHelpEstimated": "Aus Sitzungsprotokollen, inkl. Vorbereitungszeit (höher); nur bei Claude Code mit Thinking-Start sowie neueren Codex-Logs ohne direkten Tool-Aufruf",
+    "firstTokenHelpEstimated": "Die Schätzung aus Sitzungsprotokollen kann durch die Vorbereitungszeit zu hoch ausfallen. Bei Claude Code muss die Antwort mit einer Denkphase beginnen. Bei Codex sind neuere Logs nötig und die Antwort darf nicht mit einem Tool-Aufruf beginnen",
     "firstTokenSumHelpTitle": "Zeit bis zum ersten Token",
     "firstTokenSumHelp": "Median der Wartezeit bis zur ersten Ausgabe (reduziert Ausreißer).",
     "firstTokenSumHelpRouted": "Nur erfolgreiche Streaming-Anfragen der letzten 30 Tage",

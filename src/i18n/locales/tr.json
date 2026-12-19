@@ -2859,7 +2859,7 @@
     "firstTokenHelpTitle": "İlk token süresi",
     "firstTokenHelp": "İstek gönderildikten modelin yanıt vermeye başlamasına kadar geçen bekleme süresi.",
     "firstTokenHelpRouted": "Yönlendirme hizmeti tarafından doğrudan ölçülür",
-    "firstTokenHelpEstimated": "Günlüklerden tahmin, istek hazırlama süresi dahil (daha yüksek); yalnızca düşünme ile başlayan Claude Code yanıtları ve doğrudan araç çağırmayan yeni Codex günlüklerinde kullanılabilir",
+    "firstTokenHelpEstimated": "Oturum günlüklerine dayalı tahmin, istek hazırlama süresini de içerdiğinden yüksek çıkabilir. Claude Code yanıtı düşünmeyle başlamalıdır. Codex için yeni biçimli günlükler gerekir ve yanıt araç çağrısıyla başlamamalıdır",
     "firstTokenSumHelpTitle": "İlk token süresi",
     "firstTokenSumHelp": "Modelin yanıt vermeye başlamasına kadar geçen medyan bekleme süresi (ani gecikmelerin etkisini azaltır).",
     "firstTokenSumHelpRouted": "Yalnızca son 30 gündeki başarılı akış istekleri",

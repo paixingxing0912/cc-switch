@@ -2946,7 +2946,7 @@
     "firstTokenHelpTitle": "First-token time",
     "firstTokenHelp": "Wait time from sending a request until the model starts responding.",
     "firstTokenHelpRouted": "Measured directly by the routing service",
-    "firstTokenHelpEstimated": "From session logs; includes request prep time (reads high). Available for Claude Code thinking-first replies and newer Codex logs not opening with a tool call",
+    "firstTokenHelpEstimated": "Estimates from session logs include request prep time and can run high. Claude Code replies must start with thinking. Codex requires newer logs and replies that don’t start with a tool call",
     "firstTokenSumHelpTitle": "First-token time",
     "firstTokenSumHelp": "Median wait time until the model starts responding (reduces impact of slow outliers).",
     "firstTokenSumHelpRouted": "Successful streaming requests from the last 30 days only",
